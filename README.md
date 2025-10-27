@@ -21,8 +21,8 @@ Learn what support vector machines are and how they are used for linear or nonli
 
 | Topic | Skills |
 | ------ | ------ |
-| [Slides](./01-slides/) | - Understand the intuition behind decision trees |
-| [K-Nearest Neighbors](./02-decision-trees/) | - Prepare data for using CART<br/>- Implement Decision Trees with CART using `scikit-learn` |
+| [Slides](./01-slides/) | - Understand what Supporty Vector Machines are and how they work |
+| [SVMs](./02-svms/) | - Soft-Margin SVMs on the wine quality data<br />-Kernel SVMs on the MNIST data |
 
 
 ## Prerequisites
